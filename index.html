@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Speed Kart Arena – A pista de kart mais emocionante do Brasil. Agende sua bateria, conheça nossa frota e participe dos campeonatos." />
+  <title>Speed Kart Arena – Velocidade é o Nosso Esporte</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,300;0,400;0,600;0,700;0,800;0,900;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <a href="https://wa.me/5511999999999" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Fale conosco pelo WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <header class="site-header" id="topo">
+    <nav class="navbar" aria-label="Navegação principal">
+      <div class="navbar__container">
+
+        <a href="#topo" class="navbar__logo" aria-label="Speed Kart Arena - Ir para o início">
+          <span class="logo__icon" aria-hidden="true">&#9654;</span>
+          <span class="logo__text">SPEED<span class="logo__accent">KART</span></span>
+        </a>
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-hidden="true" />
+        <label for="menu-toggle" class="menu-icon" aria-label="Abrir menu de navegação">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <ul class="navbar__menu" role="list">
+          <li><a href="#sobre" class="navbar__link">Sobre Nós</a></li>
+          <li><a href="#pistas" class="navbar__link">Pistas</a></li>
+          <li><a href="#frota" class="navbar__link">Frota</a></li>
+          <li><a href="#campeonatos" class="navbar__link">Campeonatos</a></li>
+          <li><a href="#galeria" class="navbar__link">Galeria</a></li>
+          <li><a href="#contato" class="navbar__link">Contato</a></li>
+          <li><a href="#reservas" class="navbar__link navbar__link--cta">Reservar Agora</a></li>
+        </ul>
+
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero" id="hero" aria-label="Seção principal">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="hero__content">
+        <p class="hero__tag">&#9632; KARTÓDROMO PROFISSIONAL</p>
+        <h1 class="hero__title">
+          SINTA A<br />
+          <span class="hero__title--accent">ADRENALINA</span><br />
+          NA PISTA
+        </h1>
+        <p class="hero__subtitle">
+          Mais de 1.200 metros de pista profissional, karts de última geração e experiências inesquecíveis para toda a família.
+        </p>
+        <div class="hero__actions">
+          <a href="#reservas" class="btn btn--primary">Agendar Bateria</a>
+          <a href="#sobre" class="btn btn--outline">Conheça a Arena</a>
+        </div>
+      </div>
+
+      <div class="hero__stats" aria-label="Estatísticas da arena">
+        <div class="stat-item">
+          <span class="stat-item__number">1.200<span class="stat-item__unit">m</span></span>
+          <span class="stat-item__label">Extensão da Pista</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-item__number">30<span class="stat-item__unit">+</span></span>
+          <span class="stat-item__label">Karts na Frota</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-item__number">50k<span class="stat-item__unit">+</span></span>
+          <span class="stat-item__label">Pilotos Atendidos</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-item__number">15<span class="stat-item__unit">+</span></span>
+          <span class="stat-item__label">Anos de Experiência</span>
+        </div>
+      </div>
+
+      <a href="#sobre" class="hero__scroll" aria-label="Rolar para a próxima seção">
+        <span class="hero__scroll-icon" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <section class="features" aria-label="Diferenciais da arena">
+      <div class="container">
+        <div class="features__grid">
+
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3 class="feature-card__title">Pista Profissional</h3>
+            <p class="feature-card__text">Traçado homologado com 1.200m de extensão, curvas técnicas e retas de alta velocidade.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h3 class="feature-card__title">Baterias Cronometradas</h3>
+            <p class="feature-card__text">Sessões de 10 a 20 minutos com cronometragem eletrônica e relatório de desempenho.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 class="feature-card__title">Eventos & Grupos</h3>
+            <p class="feature-card__text">Pacotes especiais para aniversários, confraternizações corporativas e eventos privados.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 class="feature-card__title">Segurança Total</h3>
+            <p class="feature-card__text">EPI completo fornecido, barreiras de proteção, equipe treinada e protocolos rigorosos.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <section class="about" id="sobre" aria-label="Sobre a Speed Kart Arena">
+      <div class="container">
+        <div class="about__grid">
+
+          <div class="about__media">
+            <div class="about__img-wrapper">
+
+              <div class="about__img-placeholder" role="img" aria-label="Imagem da pista de kart Speed Kart Arena">
+                <span class="placeholder-text">[ IMAGEM DA PISTA ]</span>
+              </div>
+              <div class="about__badge">
+                <span class="about__badge-number">15</span>
+                <span class="about__badge-label">Anos de<br>Paixão</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about__content">
+            <p class="section-tag">&#9632; NOSSA HISTÓRIA</p>
+            <h2 class="section-title">Nascemos para<br><span class="text-accent">Acelerar</span> com Você</h2>
+            <p class="about__text">
+              Fundada em 2009, a Speed Kart Arena nasceu do sonho de dois pilotos apaixonados por automobilismo. Hoje, somos referência nacional em kartismo amador e profissional, com uma estrutura de ponta que recebe desde crianças em sua primeira volta até pilotos competindo em campeonatos regionais.
+            </p>
+            <p class="about__text">
+              Nossa missão é democratizar o esporte a motor, oferecendo experiências seguras, emocionantes e acessíveis para todos os perfis de piloto.
+            </p>
+            <div class="about__values">
+              <div class="value-item">
+                <span class="value-item__icon" aria-hidden="true">&#9670;</span>
+                <div>
+                  <strong>Missão</strong>
+                  <p>Proporcionar a melhor experiência de kartismo do Brasil.</p>
+                </div>
+              </div>
+              <div class="value-item">
+                <span class="value-item__icon" aria-hidden="true">&#9670;</span>
+                <div>
+                  <strong>Visão</strong>
+                  <p>Ser o kartódromo mais reconhecido da América Latina até 2030.</p>
+                </div>
+              </div>
+              <div class="value-item">
+                <span class="value-item__icon" aria-hidden="true">&#9670;</span>
+                <div>
+                  <strong>Valores</strong>
+                  <p>Segurança, paixão, respeito e adrenalina em cada curva.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="tracks" id="pistas" aria-label="Nossas pistas">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">&#9632; INFRAESTRUTURA</p>
+          <h2 class="section-title">Nossas <span class="text-accent">Pistas</span></h2>
+          <p class="section-subtitle">Dois traçados distintos para diferentes níveis de experiência e modalidades de corrida.</p>
+        </div>
+
+        <div class="tracks__tabs" role="tablist" aria-label="Selecionar pista">
+          <input type="radio" name="track-tab" id="tab-pista1" class="track-tab-input" checked aria-label="Pista Principal" />
+          <input type="radio" name="track-tab" id="tab-pista2" class="track-tab-input" aria-label="Pista Kids" />
+
+          <div class="tracks__tab-labels">
+            <label for="tab-pista1" class="track-tab-label" role="tab">Pista Principal</label>
+            <label for="tab-pista2" class="track-tab-label" role="tab">Pista Kids</label>
+          </div>
+
+          <div class="tracks__panels">
+
+            <div class="track-panel" id="panel-pista1" role="tabpanel">
+              <div class="track-panel__grid">
+                <div class="track-panel__info">
+                  <h3 class="track-panel__name">Pista Principal</h3>
+                  <p class="track-panel__desc">Traçado técnico com 1.200 metros de extensão, 12 curvas variadas, duas retas de alta velocidade e elevações que garantem emoção do início ao fim.</p>
+                  <ul class="track-specs" aria-label="Especificações da pista principal">
+                    <li class="track-spec">
+                      <span class="track-spec__label">Extensão</span>
+                      <span class="track-spec__value">1.200 metros</span>
+                    </li>
+                    <li class="track-spec">
+                      <span class="track-spec__label">Largura</span>
+                      <span class="track-spec__value">7 metros</span>
+                    </li>
+                    <li class="track-spec">
+                      <span class="track-spec__label">Número de Curvas</span>
+                      <span class="track-spec__value">12 curvas</span>
+                    </li>
+                    <li class="track-spec">
+                      <span class="track-spec__label">Velocidade Máxima</span>
+                      <span class="track-spec__value">até 80 km/h</span>
+                    </li>
+                    <li class="track-spec">
+                      <span class="track-spec__label">Iluminação</span>
+                      <span class="track-spec__value">LED noturno</span>
+                    </li>
+                    <li class="track-spec">
+                      <span class="track-spec__label">Homologação</span>
+                      <span class="track-spec__value">CBA / FIA</span>
+                    </li>
+                  </ul>
+                  <a href="#reservas" class="btn btn--primary">Reservar Pista</a>
+                </div>
+                <div class="track-panel__visual">
+
+                  <div class="track-svg-wrapper" aria-label="Diagrama do traçado da pista principal">
+                    <svg class="track-svg" viewBox="0 0 500 350" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Traçado da Pista Principal">
+                      <title>Traçado da Pista Principal</title>
+
+                      <rect width="500" height="350" fill="#111" rx="8"/>
+                      <path d="M 80 200 Q 60 200 60 180 L 60 120 Q 60 80 100 80 L 200 80 Q 230 80 240 60 L 260 40 Q 280 20 310 30 L 380 60 Q 420 75 430 110 L 440 160 Q 445 200 420 220 L 380 240 Q 350 250 330 270 L 300 300 Q 270 320 240 310 L 180 290 Q 140 275 120 250 L 100 230 Q 90 215 80 200 Z"
+                            fill="none" stroke="#dc0000" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+
+                      <path d="M 80 200 Q 60 200 60 180 L 60 120 Q 60 80 100 80 L 200 80 Q 230 80 240 60 L 260 40 Q 280 20 310 30 L 380 60 Q 420 75 430 110 L 440 160 Q 445 200 420 220 L 380 240 Q 350 250 330 270 L 300 300 Q 270 320 240 310 L 180 290 Q 140 275 120 250 L 100 230 Q 90 215 80 200 Z"
+                            fill="none" stroke="#f5d700" stroke-width="1.5" stroke-dasharray="8 6" opacity="0.6"/>
+
+                      <line x1="70" y1="188" x2="92" y2="212" stroke="#f5d700" stroke-width="3"/>
+
+                      <circle cx="60" cy="120" r="5" fill="#f5d700" opacity="0.8"/>
+                      <circle cx="200" cy="80" r="5" fill="#f5d700" opacity="0.8"/>
+                      <circle cx="310" cy="30" r="5" fill="#f5d700" opacity="0.8"/>
+                      <circle cx="440" cy="160" r="5" fill="#f5d700" opacity="0.8"/>
+                      <circle cx="330" cy="270" r="5" fill="#f5d700" opacity="0.8"/>
+                      <circle cx="180" cy="290" r="5" fill="#f5d700" opacity="0.8"/>
+
+                      <text x="55" y="232" fill="#f5d700" font-size="10" font-family="Barlow Condensed, sans-serif" font-weight="700" letter-spacing="1">LARGADA</text>
+
+                      <path d="M 68 175 L 75 165 L 82 175" fill="none" stroke="#f5d700" stroke-width="2"/>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="track-panel" id="panel-pista2" role="tabpanel">
+              <div class="track-panel__grid">
+                <div class="track-panel__info">
+                  <h3 class="track-panel__name">Pista Kids</h3>
+                  <p class="track-panel__desc">Traçado seguro e divertido projetado especialmente para crianças de 6 a 12 anos, com karts elétricos de baixa velocidade e barreiras de proteção reforçadas.</p>
+                  <ul class="track-specs" aria-label="Especificações da pista kids">
+                    <li class="track-spec">
+                      <span class="track-spec__label">Extensão</span>
+                      <span class="track-spec__value">450 metros</span>
+                    </li>
+                    <li class="track-spec">
+                      <span class="track-spec__label">Largura</span>
+                      <span class="track-spec__value">5 metros</span>
+                    </li>
+                    <li class="track-spec">
+                      <span class="track-spec__label">Número de Curvas</span>
+                      <span class="track-spec__value">8 curvas</span>
+                    </li>
+                    <li class="track-spec">
+                      <span class="track-spec__label">Velocidade Máxima</span>
+                      <span class="track-spec__value">até 30 km/h</span>
+                    </li>
+                    <li class="track-spec">
+                      <span class="track-spec__label">Faixa Etária</span>
+                      <span class="track-spec__value">6 a 12 anos</span>
+                    </li>
+                    <li class="track-spec">
+                      <span class="track-spec__label">Motorização</span>
+                      <span class="track-spec__value">Elétrico</span>
+                    </li>
+                  </ul>
+                  <a href="#reservas" class="btn btn--primary">Reservar Pista Kids</a>
+                </div>
+                <div class="track-panel__visual">
+                  <div class="track-svg-wrapper" aria-label="Diagrama do traçado da pista kids">
+                    <svg class="track-svg" viewBox="0 0 500 350" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Traçado da Pista Kids">
+                      <title>Traçado da Pista Kids</title>
+                      <rect width="500" height="350" fill="#111" rx="8"/>
+                      <path d="M 100 220 Q 80 220 80 200 L 80 150 Q 80 120 110 120 L 200 120 Q 230 120 240 100 L 260 80 Q 280 60 310 70 L 370 100 Q 400 115 400 150 L 400 200 Q 400 230 370 240 L 280 260 Q 250 265 220 250 L 160 235 Q 125 228 100 220 Z"
+                            fill="none" stroke="#f5d700" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+                      <path d="M 100 220 Q 80 220 80 200 L 80 150 Q 80 120 110 120 L 200 120 Q 230 120 240 100 L 260 80 Q 280 60 310 70 L 370 100 Q 400 115 400 150 L 400 200 Q 400 230 370 240 L 280 260 Q 250 265 220 250 L 160 235 Q 125 228 100 220 Z"
+                            fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="8 6" opacity="0.4"/>
+                      <line x1="88" y1="208" x2="112" y2="232" stroke="#f5d700" stroke-width="3"/>
+                      <text x="72" y="250" fill="#f5d700" font-size="10" font-family="Barlow Condensed, sans-serif" font-weight="700" letter-spacing="1">LARGADA</text>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="fleet" id="frota" aria-label="Frota de karts">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">&#9632; EQUIPAMENTOS</p>
+          <h2 class="section-title">Nossa <span class="text-accent">Frota</span></h2>
+          <p class="section-subtitle">Karts de última geração para todos os perfis, do iniciante ao piloto experiente.</p>
+        </div>
+
+        <div class="fleet__grid">
+
+          <article class="kart-card">
+            <div class="kart-card__img-wrapper">
+
+              <div class="kart-card__img-placeholder" role="img" aria-label="Kart Iniciante">
+                <span class="placeholder-text">[ KART INICIANTE ]</span>
+              </div>
+              <span class="kart-card__badge">Iniciante</span>
+            </div>
+            <div class="kart-card__body">
+              <h3 class="kart-card__name">Kart Sprint 100</h3>
+              <p class="kart-card__desc">Ideal para quem está dando os primeiros passos no kartismo. Motor de 100cc com controle de velocidade progressivo.</p>
+              <ul class="kart-card__specs" aria-label="Especificações do Kart Sprint 100">
+                <li><span>Motor</span><strong>100cc</strong></li>
+                <li><span>Velocidade Máx.</span><strong>60 km/h</strong></li>
+                <li><span>Peso Mínimo</span><strong>50 kg</strong></li>
+                <li><span>Idade Mínima</span><strong>14 anos</strong></li>
+              </ul>
+              <a href="#reservas" class="btn btn--outline btn--sm">Reservar</a>
+            </div>
+          </article>
+
+          <article class="kart-card kart-card--featured">
+            <div class="kart-card__img-wrapper">
+              <div class="kart-card__img-placeholder" role="img" aria-label="Kart Intermediário">
+                <span class="placeholder-text">[ KART INTERMEDIÁRIO ]</span>
+              </div>
+              <span class="kart-card__badge kart-card__badge--hot">Mais Popular</span>
+            </div>
+            <div class="kart-card__body">
+              <h3 class="kart-card__name">Kart Racing 125</h3>
+              <p class="kart-card__desc">O favorito dos nossos pilotos. Motor de 125cc com excelente relação entre potência e controle para corridas emocionantes.</p>
+              <ul class="kart-card__specs" aria-label="Especificações do Kart Racing 125">
+                <li><span>Motor</span><strong>125cc</strong></li>
+                <li><span>Velocidade Máx.</span><strong>80 km/h</strong></li>
+                <li><span>Peso Mínimo</span><strong>60 kg</strong></li>
+                <li><span>Idade Mínima</span><strong>16 anos</strong></li>
+              </ul>
+              <a href="#reservas" class="btn btn--primary btn--sm">Reservar</a>
+            </div>
+          </article>
+
+          <article class="kart-card">
+            <div class="kart-card__img-wrapper">
+              <div class="kart-card__img-placeholder" role="img" aria-label="Kart Profissional">
+                <span class="placeholder-text">[ KART PROFISSIONAL ]</span>
+              </div>
+              <span class="kart-card__badge kart-card__badge--pro">Pro</span>
+            </div>
+            <div class="kart-card__body">
+              <h3 class="kart-card__name">Kart Pro 250</h3>
+              <p class="kart-card__desc">Para pilotos experientes que buscam o máximo desempenho. Motor de 250cc com câmbio sequencial e telemetria embarcada.</p>
+              <ul class="kart-card__specs" aria-label="Especificações do Kart Pro 250">
+                <li><span>Motor</span><strong>250cc</strong></li>
+                <li><span>Velocidade Máx.</span><strong>120 km/h</strong></li>
+                <li><span>Peso Mínimo</span><strong>65 kg</strong></li>
+                <li><span>Idade Mínima</span><strong>18 anos</strong></li>
+              </ul>
+              <a href="#reservas" class="btn btn--outline btn--sm">Reservar</a>
+            </div>
+          </article>
+
+          <article class="kart-card">
+            <div class="kart-card__img-wrapper">
+              <div class="kart-card__img-placeholder" role="img" aria-label="Kart Elétrico Kids">
+                <span class="placeholder-text">[ KART ELÉTRICO KIDS ]</span>
+              </div>
+              <span class="kart-card__badge">Kids</span>
+            </div>
+            <div class="kart-card__body">
+              <h3 class="kart-card__name">Kart Elétrico Kids</h3>
+              <p class="kart-card__desc">Motor elétrico silencioso e seguro, projetado para crianças. Controle remoto de emergência para os pais e velocidade limitada.</p>
+              <ul class="kart-card__specs" aria-label="Especificações do Kart Elétrico Kids">
+                <li><span>Motor</span><strong>Elétrico</strong></li>
+                <li><span>Velocidade Máx.</span><strong>30 km/h</strong></li>
+                <li><span>Peso Mínimo</span><strong>20 kg</strong></li>
+                <li><span>Faixa Etária</span><strong>6–12 anos</strong></li>
+              </ul>
+              <a href="#reservas" class="btn btn--outline btn--sm">Reservar</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="booking" id="reservas" aria-label="Como fazer uma reserva">
+      <div class="booking__bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header section-header--light">
+          <p class="section-tag section-tag--dark">&#9632; AGENDAMENTO</p>
+          <h2 class="section-title">Reserve sua <span class="text-accent">Bateria</span></h2>
+          <p class="section-subtitle">Simples, rápido e sem complicação. Siga os passos abaixo e garanta sua vaga na pista.</p>
+        </div>
+
+        <div class="booking__steps">
+          <div class="booking-step">
+            <div class="booking-step__number" aria-hidden="true">01</div>
+            <div class="booking-step__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <h3 class="booking-step__title">Escolha a Data</h3>
+            <p class="booking-step__text">Selecione o dia e horário disponível na nossa agenda online.</p>
+          </div>
+          <div class="booking-step__connector" aria-hidden="true"></div>
+          <div class="booking-step">
+            <div class="booking-step__number" aria-hidden="true">02</div>
+            <div class="booking-step__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"/><polyline points="16 21 16 7 8 7 8 21"/></svg>
+            </div>
+            <h3 class="booking-step__title">Escolha o Kart</h3>
+            <p class="booking-step__text">Selecione o modelo de kart de acordo com seu perfil e experiência.</p>
+          </div>
+          <div class="booking-step__connector" aria-hidden="true"></div>
+          <div class="booking-step">
+            <div class="booking-step__number" aria-hidden="true">03</div>
+            <div class="booking-step__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <h3 class="booking-step__title">Seus Dados</h3>
+            <p class="booking-step__text">Preencha seus dados pessoais e assine o termo de responsabilidade.</p>
+          </div>
+          <div class="booking-step__connector" aria-hidden="true"></div>
+          <div class="booking-step">
+            <div class="booking-step__number" aria-hidden="true">04</div>
+            <div class="booking-step__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+            </div>
+            <h3 class="booking-step__title">Pagamento</h3>
+            <p class="booking-step__text">Pague com segurança via PIX, cartão de crédito ou débito.</p>
+          </div>
+        </div>
+
+        <div class="booking__cta">
+          <a href="https://wa.me/5511999999999" class="btn btn--primary btn--lg" target="_blank" rel="noopener noreferrer">
+            Agendar pelo WhatsApp
+          </a>
+          <p class="booking__cta-note">Ou ligue: <a href="tel:+5511999999999">(11) 9 9999-9999</a></p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="championships" id="campeonatos" aria-label="Campeonatos e competições">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">&#9632; COMPETIÇÕES</p>
+          <h2 class="section-title">Campeonatos <span class="text-accent">2025</span></h2>
+          <p class="section-subtitle">Participe das nossas competições e mostre que você tem o que é preciso para ser campeão.</p>
+        </div>
+
+        <div class="championships__grid">
+
+          <div class="champ-card champ-card--upcoming">
+            <div class="champ-card__header">
+              <span class="champ-card__status champ-card__status--open">Inscrições Abertas</span>
+              <span class="champ-card__date">15 AGO 2025</span>
+            </div>
+            <h3 class="champ-card__title">Copa Speed Kart – Etapa 3</h3>
+            <p class="champ-card__desc">Terceira etapa do campeonato anual. Categoria Amador e Intermediário. Premiação total de R$ 5.000.</p>
+            <div class="champ-card__info">
+              <span>&#128101; 48 inscritos</span>
+              <span>&#127942; R$ 5.000 em prêmios</span>
+            </div>
+            <a href="#contato" class="btn btn--primary btn--sm">Inscrever-se</a>
+          </div>
+
+          <div class="champ-card">
+            <div class="champ-card__header">
+              <span class="champ-card__status champ-card__status--soon">Em Breve</span>
+              <span class="champ-card__date">20 SET 2025</span>
+            </div>
+            <h3 class="champ-card__title">Enduro das 6 Horas</h3>
+            <p class="champ-card__desc">Corrida de resistência em equipes de 4 pilotos. A prova mais aguardada do ano com transmissão ao vivo.</p>
+            <div class="champ-card__info">
+              <span>&#128101; Equipes de 4</span>
+              <span>&#127942; R$ 12.000 em prêmios</span>
+            </div>
+            <a href="#contato" class="btn btn--outline btn--sm">Saber Mais</a>
+          </div>
+
+          <div class="champ-card">
+            <div class="champ-card__header">
+              <span class="champ-card__status champ-card__status--soon">Em Breve</span>
+              <span class="champ-card__date">10 NOV 2025</span>
+            </div>
+            <h3 class="champ-card__title">Grande Final – Copa Speed</h3>
+            <p class="champ-card__desc">A grande final do campeonato anual com os melhores pilotos de todas as etapas. Troféu e premiação especial.</p>
+            <div class="champ-card__info">
+              <span>&#128101; Top 20 pilotos</span>
+              <span>&#127942; R$ 20.000 em prêmios</span>
+            </div>
+            <a href="#contato" class="btn btn--outline btn--sm">Saber Mais</a>
+          </div>
+
+        </div>
+
+
+        <div class="ranking">
+          <h3 class="ranking__title">Ranking Atual – Copa Speed Kart 2025</h3>
+          <div class="ranking__table-wrapper" role="region" aria-label="Tabela de ranking">
+            <table class="ranking__table">
+              <thead>
+                <tr>
+                  <th scope="col">Pos.</th>
+                  <th scope="col">Piloto</th>
+                  <th scope="col">Pontos</th>
+                  <th scope="col">Vitórias</th>
+                  <th scope="col">Pódios</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="ranking__row ranking__row--gold">
+                  <td><span class="medal medal--gold">&#129351;</span> 1º</td>
+                  <td>Carlos Mendonça</td>
+                  <td><strong>285</strong></td>
+                  <td>4</td>
+                  <td>6</td>
+                </tr>
+                <tr class="ranking__row ranking__row--silver">
+                  <td><span class="medal medal--silver">&#129352;</span> 2º</td>
+                  <td>Ana Paula Ferreira</td>
+                  <td><strong>261</strong></td>
+                  <td>3</td>
+                  <td>5</td>
+                </tr>
+                <tr class="ranking__row ranking__row--bronze">
+                  <td><span class="medal medal--bronze">&#129353;</span> 3º</td>
+                  <td>Ricardo Oliveira</td>
+                  <td><strong>248</strong></td>
+                  <td>2</td>
+                  <td>5</td>
+                </tr>
+                <tr>
+                  <td>4º</td>
+                  <td>Fernanda Costa</td>
+                  <td><strong>230</strong></td>
+                  <td>2</td>
+                  <td>4</td>
+                </tr>
+                <tr>
+                  <td>5º</td>
+                  <td>Thiago Almeida</td>
+                  <td><strong>215</strong></td>
+                  <td>1</td>
+                  <td>3</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="testimonials" aria-label="Depoimentos de clientes">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">&#9632; DEPOIMENTOS</p>
+          <h2 class="section-title">O Que Dizem Nossos <span class="text-accent">Pilotos</span></h2>
+        </div>
+
+        <div class="testimonials__grid">
+
+          <article class="testimonial-card">
+            <div class="testimonial-card__stars" aria-label="5 estrelas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote class="testimonial-card__quote">
+              "Experiência incrível! A pista é muito bem mantida, os karts são potentes e a equipe é super atenciosa. Com certeza voltarei em breve."
+            </blockquote>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">CM</div>
+              <div>
+                <cite class="testimonial-card__name">Carlos Mendonça</cite>
+                <span class="testimonial-card__role">Piloto Amador</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-card__stars" aria-label="5 estrelas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote class="testimonial-card__quote">
+              "Levei meu filho de 8 anos na pista kids e foi a melhor decisão! Ele adorou e já quer voltar toda semana. Segurança impecável."
+            </blockquote>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">MR</div>
+              <div>
+                <cite class="testimonial-card__name">Márcia Rodrigues</cite>
+                <span class="testimonial-card__role">Mãe de Piloto</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-card__stars" aria-label="5 estrelas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote class="testimonial-card__quote">
+              "Fizemos a confraternização da empresa aqui e foi um sucesso total. Organização perfeita, buffet excelente e muita adrenalina. Recomendo!"
+            </blockquote>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">TS</div>
+              <div>
+                <cite class="testimonial-card__name">Thiago Santos</cite>
+                <span class="testimonial-card__role">Gestor Corporativo</span>
+              </div>
+            </footer>
+          </article>
+
+        </div>
+      </div>
+    </section>
+    
+    <section class="gallery" id="galeria" aria-label="Galeria de fotos">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">&#9632; GALERIA</p>
+          <h2 class="section-title">Momentos <span class="text-accent">Inesquecíveis</span></h2>
+          <p class="section-subtitle">Reviva a emoção das nossas corridas e eventos.</p>
+        </div>
+
+        <div class="gallery__grid" aria-label="Grade de fotos da galeria">
+
+          <div class="gallery__item gallery__item--large" role="img" aria-label="Kart em alta velocidade na reta principal">
+            <div class="gallery__placeholder"><span>[ FOTO 1 – KART EM AÇÃO ]</span></div>
+            <div class="gallery__overlay"><span>Kart em Ação</span></div>
+          </div>
+          <div class="gallery__item" role="img" aria-label="Largada de corrida">
+            <div class="gallery__placeholder"><span>[ FOTO 2 – LARGADA ]</span></div>
+            <div class="gallery__overlay"><span>Largada</span></div>
+          </div>
+          <div class="gallery__item" role="img" aria-label="Pódio de campeonato">
+            <div class="gallery__placeholder"><span>[ FOTO 3 – PÓDIO ]</span></div>
+            <div class="gallery__overlay"><span>Pódio</span></div>
+          </div>
+          <div class="gallery__item" role="img" aria-label="Evento corporativo na pista">
+            <div class="gallery__placeholder"><span>[ FOTO 4 – EVENTO ]</span></div>
+            <div class="gallery__overlay"><span>Evento Corporativo</span></div>
+          </div>
+          <div class="gallery__item gallery__item--tall" role="img" aria-label="Vista aérea da pista">
+            <div class="gallery__placeholder"><span>[ FOTO 5 – VISTA AÉREA ]</span></div>
+            <div class="gallery__overlay"><span>Vista Aérea</span></div>
+          </div>
+          <div class="gallery__item" role="img" aria-label="Piloto no box">
+            <div class="gallery__placeholder"><span>[ FOTO 6 – BOX ]</span></div>
+            <div class="gallery__overlay"><span>Box de Preparação</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="contact" id="contato" aria-label="Entre em contato">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">&#9632; FALE CONOSCO</p>
+          <h2 class="section-title">Entre em <span class="text-accent">Contato</span></h2>
+          <p class="section-subtitle">Tire suas dúvidas, faça reservas ou solicite orçamentos para eventos.</p>
+        </div>
+
+        <div class="contact__grid">
+
+
+          <div class="contact__info">
+            <div class="contact-info-item">
+              <div class="contact-info-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <strong>Endereço</strong>
+                <p>Av. das Corridas, 1200 – Galpão A<br>São Paulo – SP, CEP 01234-567</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <strong>Telefone / WhatsApp</strong>
+                <p><a href="tel:+5511999999999">(11) 9 9999-9999</a></p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <strong>E-mail</strong>
+                <p><a href="mailto:contato@speedkartarena.com.br">contato@speedkartarena.com.br</a></p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <strong>Horário de Funcionamento</strong>
+                <p>Seg–Sex: 14h às 22h<br>Sáb–Dom: 10h às 23h</p>
+              </div>
+            </div>
+
+
+            <div class="contact__map" role="img" aria-label="Mapa de localização da Speed Kart Arena">
+              <span class="placeholder-text">[ MAPA – EMBED DO GOOGLE MAPS ]</span>
+            </div>
+          </div>
+
+
+          <div class="contact__form-wrapper">
+            <form class="contact-form" action="#" method="post" aria-label="Formulário de contato">
+              <h3 class="contact-form__title">Envie uma Mensagem</h3>
+
+              <div class="form-group">
+                <label for="nome" class="form-label">Nome Completo <span aria-hidden="true">*</span></label>
+                <input type="text" id="nome" name="nome" class="form-input" placeholder="Seu nome completo" required autocomplete="name" />
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="email" class="form-label">E-mail <span aria-hidden="true">*</span></label>
+                  <input type="email" id="email" name="email" class="form-input" placeholder="seu@email.com" required autocomplete="email" />
+                </div>
+                <div class="form-group">
+                  <label for="telefone" class="form-label">Telefone</label>
+                  <input type="tel" id="telefone" name="telefone" class="form-input" placeholder="(11) 9 0000-0000" autocomplete="tel" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="assunto" class="form-label">Assunto <span aria-hidden="true">*</span></label>
+                <select id="assunto" name="assunto" class="form-input form-select" required>
+                  <option value="" disabled selected>Selecione um assunto</option>
+                  <option value="reserva">Reserva de Bateria</option>
+                  <option value="evento">Evento Corporativo / Festa</option>
+                  <option value="campeonato">Campeonatos</option>
+                  <option value="outro">Outro</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="mensagem" class="form-label">Mensagem <span aria-hidden="true">*</span></label>
+                <textarea id="mensagem" name="mensagem" class="form-input form-textarea" placeholder="Escreva sua mensagem aqui..." rows="5" required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--full">Enviar Mensagem</button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer__top">
+      <div class="container">
+        <div class="footer__grid">
+
+
+          <div class="footer__col footer__col--brand">
+            <a href="#topo" class="navbar__logo footer__logo" aria-label="Speed Kart Arena">
+              <span class="logo__icon" aria-hidden="true">&#9654;</span>
+              <span class="logo__text">SPEED<span class="logo__accent">KART</span></span>
+            </a>
+            <p class="footer__desc">A pista de kart mais emocionante do Brasil. Velocidade, segurança e adrenalina em cada curva.</p>
+            <div class="footer__social" aria-label="Redes sociais">
+              <a href="#" class="social-link" aria-label="Instagram da Speed Kart Arena" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </a>
+              <a href="#" class="social-link" aria-label="Facebook da Speed Kart Arena" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              </a>
+              <a href="#" class="social-link" aria-label="YouTube da Speed Kart Arena" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <nav class="footer__col" aria-label="Links rápidos do rodapé">
+            <h4 class="footer__col-title">Links Rápidos</h4>
+            <ul class="footer__links" role="list">
+              <li><a href="#sobre" class="footer__link">Sobre Nós</a></li>
+              <li><a href="#pistas" class="footer__link">Nossas Pistas</a></li>
+              <li><a href="#frota" class="footer__link">Frota de Karts</a></li>
+              <li><a href="#campeonatos" class="footer__link">Campeonatos</a></li>
+              <li><a href="#galeria" class="footer__link">Galeria</a></li>
+              <li><a href="#reservas" class="footer__link">Reservas</a></li>
+            </ul>
+          </nav>
+
+
+          <div class="footer__col">
+            <h4 class="footer__col-title">Modalidades</h4>
+            <ul class="footer__links" role="list">
+              <li><a href="#frota" class="footer__link">Kart Amador</a></li>
+              <li><a href="#frota" class="footer__link">Kart Profissional</a></li>
+              <li><a href="#frota" class="footer__link">Kart Kids</a></li>
+              <li><a href="#campeonatos" class="footer__link">Campeonatos</a></li>
+              <li><a href="#reservas" class="footer__link">Eventos Corporativos</a></li>
+              <li><a href="#reservas" class="footer__link">Aniversários</a></li>
+            </ul>
+          </div>
+
+
+          <div class="footer__col">
+            <h4 class="footer__col-title">Contato</h4>
+            <address class="footer__address">
+              <p>Av. das Corridas, 1200<br>São Paulo – SP</p>
+              <p><a href="tel:+5511999999999">(11) 9 9999-9999</a></p>
+              <p><a href="mailto:contato@speedkartarena.com.br">contato@speedkartarena.com.br</a></p>
+            </address>
+            <div class="footer__hours">
+              <p><strong>Seg–Sex:</strong> 14h às 22h</p>
+              <p><strong>Sáb–Dom:</strong> 10h às 23h</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container">
+        <p class="footer__copy">
+          &copy; 2025 Speed Kart Arena. Todos os direitos reservados.
+        </p>
+        <nav class="footer__legal" aria-label="Links legais">
+          <a href="#">Política de Privacidade</a>
+          <a href="#">Termos de Uso</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
